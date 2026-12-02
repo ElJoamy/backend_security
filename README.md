@@ -197,3 +197,4 @@ escrituras en DefectDojo:
 conda run -n security python -m unittest discover -s .github/security/tests -v
 ```
 
+.
